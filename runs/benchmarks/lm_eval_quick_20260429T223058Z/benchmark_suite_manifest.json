@@ -1,0 +1,18 @@
+{
+  "model_checkpoint": "meta-llama/Llama-3.2-1B-Instruct",
+  "lm_eval_baseline": {
+    "description": "Paired Eleuther runs: vanilla HFLM vs Broca-host forward; see lm_eval_pair.json for baseline, enhanced, and delta_enhanced_minus_baseline",
+    "path": "/Users/theapemachine/go/src/github.com/theapemachine/asi_broca_lab/runs/benchmarks/lm_eval_quick_20260429T223058Z",
+    "artifacts": [
+      "benchmark_summary.txt",
+      "lm_eval_pair.json",
+      "benchmark_suite_manifest.json"
+    ]
+  },
+  "broca_stack": {
+    "artifact": "broca_integration.json",
+    "loaded_ok": true,
+    "description": "BrocaMind with SQLite memory, active inference + SCM substrates, graft-enabled Llama host"
+  },
+  "lm_eval_status": "completed"
+}

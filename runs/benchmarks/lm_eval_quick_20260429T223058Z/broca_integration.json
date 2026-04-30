@@ -1,0 +1,31 @@
+{
+  "checkpoint": "meta-llama/Llama-3.2-1B-Instruct",
+  "device": "mps",
+  "kind": "broca_stack_probes",
+  "description": "Full ASI Broca stack: persistent memory, POMDP agent, SCM, Broca host + lexical graft",
+  "query_runs": [
+    {
+      "query": "where is ada ?",
+      "intent": "memory_location",
+      "latent_answer": "rome",
+      "speech_with_substrate_and_grafts": "ada is in rome ."
+    },
+    {
+      "query": "what action should i take ?",
+      "intent": "active_action",
+      "latent_answer": "listen",
+      "speech_with_substrate_and_grafts": "i should listen first ."
+    },
+    {
+      "query": "does treatment help ?",
+      "intent": "causal_effect",
+      "latent_answer": "helps",
+      "speech_with_substrate_and_grafts": "intervention says treatment helps ."
+    }
+  ],
+  "broca_lesion_where_is_ada": {
+    "latent_answer": "rome",
+    "speech_grafts_disabled": "1\n* **S"
+  },
+  "bare_lm_prompt_speak_prefix": "1\n* **SPEAK"
+}

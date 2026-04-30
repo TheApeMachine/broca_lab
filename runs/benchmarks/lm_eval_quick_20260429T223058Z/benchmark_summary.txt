@@ -1,0 +1,8 @@
+preset=quick
+model=meta-llama/Llama-3.2-1B-Instruct
+device=mps
+tasks=winogrande,piqa,arc_easy
+limit=80
+fewshot=0
+kind=lm_eval_paired_baseline_vs_broca_host
+pair_artifact=lm_eval_pair.json

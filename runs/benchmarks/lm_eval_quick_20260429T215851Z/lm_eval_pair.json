@@ -1,0 +1,34 @@
+{
+  "model_id": "gpt2",
+  "tasks": [
+    "winogrande",
+    "piqa",
+    "arc_easy"
+  ],
+  "limit_per_task": "8",
+  "baseline_lm_eval_pure_hf": {
+    "note": "vanilla causal LM logits (Eleuther Harness); comparable to public leaderboards.",
+    "per_task_metrics": {
+      "winogrande": {
+        "acc,none": 0.5,
+        "acc_stderr,none": "N/A"
+      },
+      "piqa": {
+        "acc,none": 0.625,
+        "acc_stderr,none": "N/A",
+        "acc_norm,none": 0.625,
+        "acc_norm_stderr,none": "N/A"
+      },
+      "arc_easy": {
+        "acc,none": 0.25,
+        "acc_stderr,none": "N/A",
+        "acc_norm,none": 0.125,
+        "acc_norm_stderr,none": "N/A"
+      }
+    }
+  },
+  "enhanced_lm_eval_via_broca_host": {
+    "skipped": true,
+    "reason": "non-Llama checkpoint \u2014 Broca host only applies to LlamaFamily models"
+  }
+}

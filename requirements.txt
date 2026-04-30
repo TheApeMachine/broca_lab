@@ -1,0 +1,6 @@
+torch>=2.0
+numpy>=1.24
+transformers>=4.44
+sentencepiece>=0.1.99
+safetensors>=0.4
+pytest>=7.0

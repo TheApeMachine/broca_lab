@@ -1,0 +1,5 @@
+preset=quick
+model=gpt2
+device=cpu
+tasks=winogrande,piqa,arc_easy
+limit=6

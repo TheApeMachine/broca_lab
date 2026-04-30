@@ -1,0 +1,14 @@
+{
+  "model_checkpoint": "gpt2",
+  "lm_eval_baseline": {
+    "description": "Paired Eleuther runs: vanilla HFLM vs Broca-host forward; see lm_eval_pair.json for baseline, enhanced, and delta_enhanced_minus_baseline",
+    "path": "/Users/theapemachine/go/src/github.com/theapemachine/asi_broca_lab/runs/benchmarks/lm_eval_quick_20260429T215851Z",
+    "artifacts": [
+      "benchmark_summary.txt",
+      "lm_eval_pair.json",
+      "benchmark_suite_manifest.json"
+    ]
+  },
+  "broca_stack": null,
+  "lm_eval_status": "completed"
+}

@@ -1,0 +1,8 @@
+preset=quick
+model=gpt2
+device=mps
+tasks=winogrande,piqa,arc_easy
+limit=8
+fewshot=0
+kind=lm_eval_paired_baseline_vs_broca_host
+pair_artifact=lm_eval_pair.json

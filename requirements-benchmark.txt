@@ -1,0 +1,6 @@
+# EleutherAI LM Evaluation Harness (standard leaderboard-style tasks backed by HF datasets).
+lm-eval>=0.4.3
+accelerate>=0.26
+datasets>=3.0
+evaluate>=0.4
+tqdm>=4.65

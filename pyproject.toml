@@ -1,0 +1,10 @@
+[project]
+name = "asi-broca-lab"
+version = "0.2.0"
+description = "Runnable neural grafting lab that treats an LLM-like module as a Broca-style language interface over memory, active inference, and causal faculties."
+requires-python = ">=3.10"
+dependencies = ["torch>=2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

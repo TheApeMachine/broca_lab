@@ -1,0 +1,64 @@
+{
+  "model_id": "meta-llama/Llama-3.2-1B-Instruct",
+  "tasks": [
+    "winogrande",
+    "piqa",
+    "arc_easy"
+  ],
+  "limit_per_task": "80",
+  "baseline_lm_eval_pure_hf": {
+    "note": "vanilla causal LM logits (Eleuther Harness); comparable to public leaderboards.",
+    "per_task_metrics": {
+      "winogrande": {
+        "acc,none": 0.625,
+        "acc_stderr,none": "N/A"
+      },
+      "piqa": {
+        "acc,none": 0.6875,
+        "acc_stderr,none": "N/A",
+        "acc_norm,none": 0.7125,
+        "acc_norm_stderr,none": "N/A"
+      },
+      "arc_easy": {
+        "acc,none": 0.65,
+        "acc_stderr,none": "N/A",
+        "acc_norm,none": 0.65,
+        "acc_norm_stderr,none": "N/A"
+      }
+    }
+  },
+  "enhanced_lm_eval_via_broca_host": {
+    "note": "Same weights; logits flow through LlamaBrocaHost (graft tensors default to identity when no faculty frame triggers grafts).",
+    "per_task_metrics": {
+      "winogrande": {
+        "acc,none": 0.625,
+        "acc_stderr,none": "N/A"
+      },
+      "piqa": {
+        "acc,none": 0.6875,
+        "acc_stderr,none": "N/A",
+        "acc_norm,none": 0.7125,
+        "acc_norm_stderr,none": "N/A"
+      },
+      "arc_easy": {
+        "acc,none": 0.65,
+        "acc_stderr,none": "N/A",
+        "acc_norm,none": 0.65,
+        "acc_norm_stderr,none": "N/A"
+      }
+    }
+  },
+  "delta_enhanced_minus_baseline": {
+    "winogrande": {
+      "acc,none": 0.0
+    },
+    "piqa": {
+      "acc_norm,none": 0.0,
+      "acc,none": 0.0
+    },
+    "arc_easy": {
+      "acc_norm,none": 0.0,
+      "acc,none": 0.0
+    }
+  }
+}
